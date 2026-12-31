@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم الشام | Sham Restaurant — أكل شرقي أصيل</title>
+  <meta name="description" content="مطعم الشام — مشويات ومأكولات شرقية أصيلة. اطلب أونلاين عبر واتساب أو تيليجرام، توصيل سريع داخل المدينة.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top">🍽️ مطعم <span>الشام</span></a>
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#menu">المنيو</a>
+        <a href="#about">عنّا</a>
+        <a href="#order">اطلب الآن</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+      <a class="btn btn-primary btn-small header-cta" href="#order">اطلب الآن</a>
+      <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="hero-badge">⭐ 4.9 من أكثر من 2,000 عميل</p>
+        <h1>طعم شرقي أصيل،<br>يوصلك سخن لحد بابك</h1>
+        <p class="hero-sub">
+          مشويات على الفحم، أطباق شامية تقليدية، وحلويات شرقية — كلها بتتحضّر طازجة
+          عند الطلب. اطلب في دقيقة من واتساب أو تيليجرام.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-whatsapp" href="https://wa.me/201000000000?text=مرحبًا%20مطعم%20الشام،%20عايز%20أطلب" target="_blank" rel="noopener">
+            💬 اطلب عبر واتساب
+          </a>
+          <a class="btn btn-telegram" href="https://t.me/your_restaurant_bot" target="_blank" rel="noopener">
+            ✈️ اطلب عبر تيليجرام
+          </a>
+        </div>
+        <ul class="hero-points">
+          <li>🛵 توصيل خلال 30–45 دقيقة</li>
+          <li>💵 الدفع عند الاستلام</li>
+          <li>🕐 يوميًا 11 صباحًا – 1 فجرًا</li>
+        </ul>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card">
+          <div class="hero-card-emoji">🥩🔥</div>
+          <p class="hero-card-title">مشكّل مشويات الشام</p>
+          <p class="hero-card-sub">كباب • كفتة • شيش طاووق • ريش</p>
+          <p class="hero-card-price">ابتداءً من <strong>240 ج.م</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Menu ===== -->
+  <section class="section" id="menu">
+    <div class="container">
+      <h2 class="section-title">المنيو <span class="en">/ Menu</span></h2>
+      <p class="section-sub">اختار أطباقك المفضلة واضغط «أضف للطلب» — وبعدين أكّد طلبك تحت.</p>
+
+      <div class="menu-filters" role="tablist" aria-label="تصنيفات المنيو">
+        <button class="filter-btn active" data-filter="all">الكل</button>
+        <button class="filter-btn" data-filter="grill">مشويات</button>
+        <button class="filter-btn" data-filter="mains">أطباق رئيسية</button>
+        <button class="filter-btn" data-filter="sides">مقبلات وسلطات</button>
+        <button class="filter-btn" data-filter="desserts">حلويات ومشروبات</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"><!-- filled by script.js --></div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section section-alt" id="about">
+    <div class="container about-inner">
+      <div>
+        <h2 class="section-title">حكايتنا <span class="en">/ Our Story</span></h2>
+        <p>
+          بدأنا سنة 2015 بوصفات عائلية من قلب الشام، ولسه لحد النهاردة بنتبّل لحومنا
+          يوم بيوم وبنشوي على فحم طبيعي. هدفنا بسيط: نفس الطعم الأصيل اللي بتحبه،
+          بجودة ثابتة وسعر عادل، في المطعم أو عندك في البيت.
+        </p>
+        <div class="stats">
+          <div class="stat"><strong>+10</strong><span>سنوات خبرة</span></div>
+          <div class="stat"><strong>+50K</strong><span>طلب تم توصيله</span></div>
+          <div class="stat"><strong>4.9★</strong><span>تقييم العملاء</span></div>
+        </div>
+      </div>
+      <div class="about-visual" aria-hidden="true">👨‍🍳🍢🥙</div>
+    </div>
+  </section>
+
+  <!-- ===== Order ===== -->
+  <section class="section" id="order">
+    <div class="container">
+      <h2 class="section-title">اطلب الآن <span class="en">/ Order</span></h2>
+      <p class="section-sub">املأ البيانات وهنحوّلك لواتساب برسالة طلب جاهزة — أو اطلب من بوت التيليجرام مباشرة.</p>
+
+      <div class="order-layout">
+        <form class="order-form" id="orderForm" novalidate>
+          <label>
+            الاسم
+            <input type="text" name="name" required placeholder="مثال: أحمد محمد" autocomplete="name">
+          </label>
+          <label>
+            رقم الهاتف
+            <input type="tel" name="phone" required placeholder="01xxxxxxxxx" autocomplete="tel" dir="ltr">
+          </label>
+          <label>
+            العنوان
+            <input type="text" name="address" required placeholder="الحي، الشارع، رقم العمارة" autocomplete="street-address">
+          </label>
+          <label>
+            ملاحظات (اختياري)
+            <textarea name="notes" rows="2" placeholder="مثال: بدون بصل، الشطة على جنب…"></textarea>
+          </label>
+          <p class="form-error" id="formError" hidden>من فضلك املأ الاسم ورقم الهاتف والعنوان، وأضف طبقًا واحدًا على الأقل.</p>
+          <button type="submit" class="btn btn-whatsapp btn-block">💬 تأكيد الطلب عبر واتساب</button>
+          <a class="btn btn-telegram btn-block" href="https://t.me/your_restaurant_bot" target="_blank" rel="noopener">✈️ أو اطلب من بوت تيليجرام</a>
+        </form>
+
+        <aside class="cart-box" aria-label="ملخص الطلب">
+          <h3>🧺 طلبك</h3>
+          <ul class="cart-items" id="cartItems"></ul>
+          <p class="cart-empty" id="cartEmpty">لسه مفيش أطباق — اختار من المنيو فوق 👆</p>
+          <div class="cart-totals">
+            <div><span>المجموع</span><strong id="cartSubtotal">0 ج.م</strong></div>
+            <div><span>التوصيل</span><strong id="cartDelivery">30 ج.م</strong></div>
+            <div class="cart-grand"><span>الإجمالي</span><strong id="cartTotal">0 ج.م</strong></div>
+          </div>
+          <p class="cart-note">الدفع عند الاستلام نقدًا أو بالبطاقة.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact / Footer ===== -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo">🍽️ مطعم <span>الشام</span></p>
+        <p>أكل شرقي أصيل من 2015.</p>
+      </div>
+      <div>
+        <h4>تواصل معنا</h4>
+        <p>📍 12 شارع الجمهورية، وسط المدينة</p>
+        <p>📞 <a href="tel:+201000000000" dir="ltr">+20 100 000 0000</a></p>
+        <p>✉️ <a href="mailto:hello@example.com">hello@example.com</a></p>
+      </div>
+      <div>
+        <h4>ساعات العمل</h4>
+        <p>يوميًا: 11 صباحًا – 1 فجرًا</p>
+        <p>التوصيل داخل المدينة فقط</p>
+      </div>
+      <div>
+        <h4>اطلب بسرعة</h4>
+        <p><a href="https://wa.me/201000000000" target="_blank" rel="noopener">💬 واتساب</a></p>
+        <p><a href="https://t.me/your_restaurant_bot" target="_blank" rel="noopener">✈️ بوت تيليجرام</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> مطعم الشام — Sham Restaurant. جميع الحقوق محفوظة.</p>
+      <p class="en">Landing page by Nada Mohamed</p>
+    </div>
+  </footer>
+
+  <!-- Floating order button (mobile) -->
+  <a class="floating-cta" href="#order" id="floatingCta">🧺 اطلب الآن <span id="floatingCount"></span></a>
+
+  <script src="script.js"></script>
+</body>
+</html>
